@@ -1,0 +1,62 @@
+PLANTS
+  K1 age today 13.77-13.81 Gyr (ideation_routes.log P1 13.7907): PASS  13.7907 Gyr
+  K2 chi_* - chi_rec = 13584.2 Mpc (ideation_routes.log B): PASS  13584.2 Mpc
+  K3 observable volume 1.1853e13 Mpc^3 (ideation_routes2.log A3): PASS  1.1853e+13
+  K4 relics of 1e4 Msun that shut the window at 4 MeV, A3 gives 30.1: PASS  30.13
+  K4 wrong (e^-2N for e^-3N) caught: YES  (6.264e+09)
+  K5 single 1e4 Msun relic crossing, A3 gives 21.96 MeV: PASS  21.96 MeV
+  K6 pure-matter floor closed form, B2 gives 10.848 Gyr: PASS  10.848 Gyr
+  K6 wrong (a_c linear in chi) caught: YES  (13.67)
+  K7 radiation + matter floor at F = 1, B gives 11.497 Gyr: PASS  11.497 Gyr
+  K8 pure-matter floor numeric = closed form (ratio): PASS  1.000000
+
+L1: CEILING ON THE TOTAL RELIC MASS THAT HORIZON-SOLVING INFLATION AFTER THE BOUNCE LEAVES
+  M_lim = (3/4) T_reh s0 V_obs e^(-3 N_req(T_reh)), counted at the relics' mass when inflation began;
+  the relic mass drops out (same ceiling for 3, 1e4 or 1e9 Msun relics)
+    check: relics of 3e+00 Msun at 4 MeV: number 1.004e+05, mass 3.0128e+05 Msun
+    check: relics of 1e+09 Msun at 4 MeV: number 3.013e-04, mass 3.0128e+05 Msun
+  T_reh (MeV)   M_lim (Msun)   M_lim / Sgr A* (4.297e6 Msun)
+       1.00      4.8205e+06       1.1218
+       2.00      1.2051e+06       0.2805
+       4.00      3.0128e+05       0.0701
+       4.10      2.8676e+05       0.0667
+       4.30      2.6071e+05       0.0607
+       4.70      2.1822e+05       0.0508
+       5.96      1.3570e+05       0.0316
+      10.00      4.8205e+04       0.0112
+      21.96      9.9959e+03       0.0023
+     100.00      2.0113e+02       0.0000
+    1000.00      1.7018e+00       0.0000
+  slope d ln M_lim / d ln T_reh between 4 and 10 MeV: -2.0000 (expect -2 while g* is fixed)
+  M_lim equals Sgr A* at T_reh = 1.059 MeV; below 1/10 of Sgr A* above 3.349 MeV
+
+L2: RELICS X TIMES THE CEILING: INFLATION'S SHARE OF THE HORIZON AND THE CONTRACTION FLOOR
+  chi_infl <= (c/H0) X^(-1/3), c/H0 = 4448.0 Mpc = 0.3274 of chi_need
+  K9 direct horizon of N_max e-folds = (c/H0) X^(-1/3) at X = 1e+01 (ratio): PASS  1.000000
+  K9 direct horizon of N_max e-folds = (c/H0) X^(-1/3) at X = 1e+03 (ratio): PASS  1.000000
+  X          chi_infl max   chi_contr min   floor pure matter   floor F = 1   total (pure matter)  region radius
+   1.0e+00      4448.0 Mpc      9136.2 Mpc       3.300 Gyr       3.594 Gyr      17.091 Gyr   1.6459 x (4.459 x volume)
+   1.0e+01      2064.6 Mpc     11519.6 Mpc       6.615 Gyr       7.082 Gyr      20.406 Gyr   1.8144 x (5.973 x volume)
+   1.0e+02       958.3 Mpc     12625.9 Mpc       8.710 Gyr       9.271 Gyr      22.501 Gyr   1.8926 x (6.780 x volume)
+   1.0e+03       444.8 Mpc     13139.4 Mpc       9.816 Gyr      10.424 Gyr      23.607 Gyr   1.9289 x (7.177 x volume)
+   1.0e+04       206.5 Mpc     13377.7 Mpc      10.360 Gyr      10.990 Gyr      24.151 Gyr   1.9458 x (7.367 x volume)
+   1.0e+05        95.8 Mpc     13488.3 Mpc      10.620 Gyr      11.260 Gyr      24.410 Gyr   1.9536 x (7.456 x volume)
+   4.0e+05        60.4 Mpc     13523.8 Mpc      10.704 Gyr      11.347 Gyr      24.494 Gyr   1.9561 x (7.485 x volume)
+   1.0e+06        44.5 Mpc     13539.7 Mpc      10.741 Gyr      11.386 Gyr      24.532 Gyr   1.9572 x (7.498 x volume)
+   1.0e+09         4.4 Mpc     13579.7 Mpc      10.837 Gyr      11.486 Gyr      24.628 Gyr   1.9601 x (7.530 x volume)
+       inf         0.0 Mpc     13584.2 Mpc      10.848 Gyr      11.497 Gyr      24.638 Gyr   1.9604 x (7.534 x volume)
+  formula check, pure matter: 10.848 x (1 - 0.3274 X^(-1/3))^3 is exact
+  particle horizon after the bang chi_0 = 14144.4 Mpc; chi_need / chi_0 = 0.9604
+
+L3: CENSUS CASE (LRD abundance 1e-6 to 1e-4 per Mpc^3 is UNVERIFIED at source)
+  1e4 Msun seeds at 1e-06/Mpc^3: total 1.185e+11 Msun; X = 3.93e+05 at 4 MeV, 8.73e+05 at 5.96 MeV; ceiling meets it at T_reh = 8.21 keV
+  1e4 Msun seeds at 1e-04/Mpc^3: total 1.185e+13 Msun; X = 3.93e+07 at 4 MeV, 8.73e+07 at 5.96 MeV; ceiling meets it at T_reh = 0.82 keV
+
+L4: CLOSED CURVATURE AS LARGE AS OURS MAY BE (|Omega_k| <= 2e-3, same comoving value both sides)
+  curvature enters as -|Omega_k| a^-2, a negative term, so it can only shorten the floor; by how much?
+  |Omega_k| = 2e-03, pure matter: floor 10.837 Gyr (flat 10.848), change -0.09%
+  |Omega_k| = 2e-03, F = 1      : floor 11.486 Gyr (flat 11.497), change -0.10%
+  |Omega_k| = 5e-04, pure matter: floor 10.845 Gyr (flat 10.848), change -0.02%
+  |Omega_k| = 5e-04, F = 1      : floor 11.494 Gyr (flat 11.497), change -0.02%
+
+plant failures: 0

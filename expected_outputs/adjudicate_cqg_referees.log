@@ -1,0 +1,75 @@
+1. Accretion of the radiation fluid during the contraction (referee D, 1a)
+  A = 2 * 3^(3/2) = 10.392: PASS  10.3923
+  fluid rate / capture rate = 2.05: PASS  2.0528
+  coefficient k = 3 sqrt3 = 5.196: PASS  5.1962
+  growth by M = 0.385 M_H is exactly 3: PASS  3.0000
+  growth by M = (2/3) M_H is 1 + 2 sqrt3 = 4.46: PASS  4.4641
+  numerical growth to M/M_H = 0.385 matches the closed form 2.9984 (-> 3.0000 as M0/s0 -> 0): PASS  2.9984
+  numerical growth to M/M_H = 0.667 matches the closed form 4.4618 (-> 4.4641 as M0/s0 -> 0): PASS  4.4618
+  deliberate failure, capture rate 81/32 read as the fluid rate (gives 1.974, not 3): caught
+
+2. Inhomogeneity and shear in a matter contraction (referee D, 3)
+  a_c = 0.735 (start of the shortest contraction): PASS  0.7345
+  that contraction lasts 10.85 Gyr (closing_numbers.log 10.848): PASS  10.848
+  rho_b = 8.629e+18 kg/m^3: a_b = 6.779e-16, density contrast x 3.57e+22 (a^-3/2), shear/matter x 1.27e+45 (a^-3)
+  rho_b = 2.796e+19 kg/m^3: a_b = 4.581e-16, density contrast x 6.42e+22 (a^-3/2), shear/matter x 4.12e+45 (a^-3)
+  density contrast grows by at least 1e22: PASS  3.57e+22
+  shear relative to matter grows by at least 1e45: PASS  1.27e+45
+  deliberate failure, growth with a^-1 in place of a^-3/2 claimed above 1e22: caught
+
+3. Largest black hole an inflating Hubble patch can hold (referee D, minor 2b)
+  T_reh = 4.0 MeV: horizon mass 9.3644e+03 Msun, Nariai mass 3.6043e+03 Msun = 0.3849 M_H
+  T_reh = 1.8 MeV: horizon mass 4.6244e+04 Msun, Nariai mass 1.7799e+04 Msun = 0.3849 M_H
+  Nariai mass at 1.8 MeV rounds to 1.8e4 Msun: PASS  1.7799e+04
+  horizon mass at 4 MeV is 9.4e3 Msun: PASS  9.3644e+03
+  deliberate failure, Nariai mass taken as the horizon mass (4.6e4 claimed as 1.8e4): caught
+
+4. Lattice g* at the bounce-temperature bounds (referee D, 4a)
+  g*(150.0 MeV) = 26.96
+  g*(164.1 MeV) = 31.61
+  g*(214.8 MeV) = 43.01
+  g*(224.5 MeV) = 44.51
+  g*(290.7 MeV) = 51.28
+  g* at 164.1 MeV is 31.6: PASS  31.61
+  g* at 150 MeV is about 27: PASS  26.96
+  deliberate failure, g* 35 at 164 MeV (referee's inversion of the rounded 160 MeV): caught
+
+5. Neutron-star cores against the lowest allowed bounce density (referee D, 4c)
+  5 x saturation = 1.340e+18 kg/m^3 = 0.1553 of rho_b
+  8 x saturation = 2.144e+18 kg/m^3 = 0.2485 of rho_b
+  cores at 5 to 8 times saturation reach 16 to 25 percent of 8.6e18: PASS  
+
+6. Time at z = 2e6, where thermalisation of injected heat starts to fail (referee D, minor 6)
+  z = 2e6 is reached at about 70 days: PASS  69.0 days
+  re-entry of 5e7 Msun (246 s) is long before: PASS  
+
+7. Horizon of the lightest black hole at threshold (referee C, 4d and minor 2)
+  at M_min, f and r f' vanish together at r = 1.5 GM/c^2: PASS  f = -1.1e-16, r f' = 6.7e-16
+  rho_b = 2e19 kg/m^3: M_min = 2.9558 Msun, merged horizon at 1.5 GM/c^2 = 6.547 km, 2GM/c^2 = 8.729 km
+  merged horizon 6.5 km against a Schwarzschild radius of 8.7 km: PASS  6.547 km, 8.729 km
+  deliberate failure, horizon at threshold taken at the Schwarzschild radius 2GM/c^2: caught
+
+8. Growth from the end of the fluid estimate to the bounce (referee C, minor 4)
+  from M/M_H = 2/3 to 1: at most 1.5000; from 0.385 to 1: at most 2.5981
+  inflow across the edge no faster than sound, from M = M_H to the bounce: at most 20.3923
+  in all, fluid estimate to 2/3 then both bounds: at most 136.5; by way of 0.385: 158.9
+  growth before the bounce is at most about 140 on the tighter route: PASS  136.5
+  deliberate failure, photon-capture growth 1.974 in place of the fluid's 4.46, claimed as about 140: caught
+
+9. Least bounce temperature for each black-hole mass, lattice g*(T) (referee C minor 8, D 4a)
+  black hole of 10.0 Msun: rho_b > 1.7473e+18 kg/m^3, T_b > 164.059 MeV, lattice g* 31.60
+  black hole of  5.0 Msun: rho_b > 6.9892e+18 kg/m^3, T_b > 214.799 MeV, lattice g* 43.01
+  black hole of  4.5 Msun: rho_b > 8.6286e+18 kg/m^3, T_b > 224.497 MeV, lattice g* 44.50
+  black hole of  2.5 Msun: rho_b > 2.7957e+19 kg/m^3, T_b > 290.705 MeV, lattice g* 51.28
+  each temperature reproduces adjudicate_letter_referees.log to 0.05 MeV: PASS  
+  deliberate failure, free-gas g* 61.75 for 10 Msun read as the lattice bound: caught
+
+10. Size of the alpha term at the surface of a neutron star (referee C, 4c)
+  1.4 Msun, radius 12.0 km, rho_b 8.629e+18: mean density 3.846e+17 kg/m^3, alpha term / Newtonian term = 4.46 % (mean density / rho_b = 4.46 %)
+  1.4 Msun, radius 12.0 km, rho_b 2.796e+19: mean density 3.846e+17 kg/m^3, alpha term / Newtonian term = 1.38 % (mean density / rho_b = 1.38 %)
+  2.0 Msun, radius 12.0 km, rho_b 8.629e+18: mean density 5.494e+17 kg/m^3, alpha term / Newtonian term = 6.37 % (mean density / rho_b = 6.37 %)
+  2.0 Msun, radius 12.0 km, rho_b 2.796e+19: mean density 5.494e+17 kg/m^3, alpha term / Newtonian term = 1.97 % (mean density / rho_b = 1.97 %)
+  1.4 Msun of radius 12 km at rho_b = 8.6e18: the alpha term is 4.5 % of the Newtonian term: PASS  4.46 %
+  deliberate failure, radius in the mean density taken as 12 km diameter (6 km radius): caught
+
+checks failed: 0; deliberate failures caught: 8/8

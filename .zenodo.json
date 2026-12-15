@@ -1,0 +1,20 @@
+{
+  "title": "Code and verification suite for \"Black holes older than the Big Bang?\"",
+  "description": "Calculation scripts, figure sources, expected outputs, LaTeX source and automated number and planted-error verification suite for the manuscript \"Black holes older than the Big Bang?\" by B. H. Wiseman.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Wiseman, B. H.",
+      "affiliation": "Linnet Labs, Sydney, Australia"
+    }
+  ],
+  "keywords": [
+    "Bouncing cosmology",
+    "Black holes",
+    "Quantum Swiss-cheese model",
+    "Inner horizons",
+    "Primordial black holes"
+  ],
+  "license": "MIT",
+  "notes": "Code (.py, .sh) is released under the MIT License; the manuscript, appendices, figures and documentation are released under CC BY 4.0. See LICENSE."
+}

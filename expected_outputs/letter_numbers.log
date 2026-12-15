@@ -1,0 +1,41 @@
+PLANTS
+  K1 M_min at T_b = 4 MeV, g* 10.75, swiss_bounce.log gives 2.884e4 Msun: PASS  2.8841e+04
+  K1 wrong (coefficient 8/(3 sqrt3), the H_max form used with H_cl) caught: YES  (1.442e+04)
+  K2 S_BH(1 Msun) = 1.049e77 k_B (pitch_numbers.log P3): PASS  1.0490e+77
+  K3 census f_DM, 1e4 Msun at 1e-4/Mpc^3, pitch_numbers.log gives 3.003e-11: PASS  3.0027e-11
+  K4 entropy ratio, 1e4 Msun at 1e-6/Mpc^3, pitch_numbers.log gives 123: PASS  123.5
+  K4 wrong (entropy linear in M) caught: YES  (0.01235)
+  K5 re-entry t_e = GM/c^3 for 5e7 Msun, 246.3 s: PASS  246.28 s
+  K6 a_e/a_eq at re-entry of 5e7 Msun, adjudicate_pass1.log O9 gives 1.099e-5: PASS  1.0991e-05
+  K7 e-folding time at eps = 0.1, 50.1 Myr: PASS  50.05 Myr
+  K8 age at z = 7.04, ideation_routes.log F gives 0.7529 Gyr: PASS  0.7529 Gyr
+  K9 QSO1 seed at the bang, eps = 0.1, ideation_routes.log F gives 14.7 Msun: PASS  14.68
+
+N1: THRESHOLD AGAINST BOUNCE TEMPERATURE (g* 10.75 below 100 MeV)
+  T_b =     4.0 MeV (g* 10.75): rho_b = 2.101e+11 kg/m^3, M_H = 9.3665e+03, M_min = 2.8841e+04 Msun
+  T_b =     4.1 MeV (g* 10.75): rho_b = 2.319e+11 kg/m^3, M_H = 8.9152e+03, M_min = 2.7452e+04 Msun
+  T_b =    10.0 MeV (g* 10.75): rho_b = 8.205e+12 kg/m^3, M_H = 1.4986e+03, M_min = 4.6146e+03 Msun
+  T_b =   150.0 MeV (g* 17.25): rho_b = 6.666e+17 kg/m^3, M_H = 5.2580e+00, M_min = 1.6191e+01 Msun
+  T_b =  1000.0 MeV (g* 61.75): rho_b = 4.713e+21 kg/m^3, M_H = 6.2529e-02, M_min = 1.9254e-01 Msun
+  M_min = 1e+04 Msun at T_b = 6.793 MeV: every heavier hole comes through any hotter bounce
+  M_min = 1e+05 Msun at T_b = 2.148 MeV: every heavier hole comes through any hotter bounce
+  example rho_b = 2e19 kg/m^3: classical Hubble radius 2.835 km, M_min 2.956 Msun, its Schwarzschild radius 8.729 km
+
+N2: CENSUS AT n = 1e-5 PER COMOVING Mpc^3 (Matthee et al. 2024, abstract)
+  M = 1e+04 Msun: f_DM = 3.003e-12 (3e-9 bound / f_DM = 999); entropy / photons+neutrinos = 1.235e+03; t_e = 0.04926 s; heat at re-entry <= f_m a_e/a_eq = 3.91e-19
+  M = 1e+05 Msun: f_DM = 3.003e-11 (3e-9 bound / f_DM = 99.9); entropy / photons+neutrinos = 1.235e+05; t_e = 0.4926 s; heat at re-entry <= f_m a_e/a_eq = 1.24e-17
+  M = 5e+07 Msun: f_DM = 1.501e-08 (3e-9 bound / f_DM = 0.2); entropy / photons+neutrinos = 3.087e+10; t_e = 246.3 s; heat at re-entry <= f_m a_e/a_eq = 1.38e-13
+
+N3: THAT CENSUS AGAINST THE INFLATION CEILING OF closing_numbers.log
+  seeds of 1e+04 Msun: total 1.185e+12 Msun; T_reh 4.1 MeV: X = 4.133e+06; floor 10.782 Gyr; whole history 24.572 Gyr
+  seeds of 1e+04 Msun: total 1.185e+12 Msun; T_reh 5.96 MeV: X = 8.734e+06; floor 10.796 Gyr; whole history 24.587 Gyr
+  seeds of 1e+05 Msun: total 1.185e+13 Msun; T_reh 4.1 MeV: X = 4.133e+07; floor 10.817 Gyr; whole history 24.608 Gyr
+  seeds of 1e+05 Msun: total 1.185e+13 Msun; T_reh 5.96 MeV: X = 8.734e+07; floor 10.824 Gyr; whole history 24.615 Gyr
+
+N4: EDDINGTON GROWTH (eps = 0.1, duty cycle 1)
+  100 Msun seed born at z = 30 (t = 0.0986 Gyr) reaches 4.746e+07 Msun by z = 7.04
+  100 Msun seed born at z = 20 (t = 0.1776 Gyr) reaches 9.805e+06 Msun by z = 7.04
+  100 Msun seed born at z = 25 (t = 0.1287 Gyr) reaches 2.605e+07 Msun by z = 7.04
+  QSO1 needs, at the Eddington limit, a seed at the bang of 14.68 Msun; a seed born at z = 30 of 105.4 Msun
+
+plant failures: 0

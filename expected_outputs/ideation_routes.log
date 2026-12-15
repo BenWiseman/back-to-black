@@ -1,0 +1,92 @@
+PLANTS
+  (Omega_r = 9.2095e-05, Omega_Lambda = 0.68491, s0 = 2.8913e+09 per m^3)
+  P1 age today 13.77-13.81 Gyr: PASS  13.7907 Gyr
+  P2 age at z = 1089.9, 0.36-0.39 Myr: PASS  0.3712 Myr
+  D1 radiation dropped (0.478 Myr) caught: YES
+  P3 comoving distance to last scattering 13.75-14.05 Gpc: PASS  13.8643 Gpc
+  P4 particle horizon 14.0-14.4 Gpc: PASS  14.1444 Gpc
+  P5 Eddington time 0.4505 Gyr: PASS  0.45049 Gyr
+  D2 (2 pi for 4 pi) caught: YES
+  P6 e-folds needed for 1e15 GeV inflation, 55-62: PASS  59.60
+  D3 (scale-factor ratio left out) caught: YES
+
+A: RELICS VERSUS INFLATION AFTER THE BOUNCE
+  Inflation of N e-folds after the bounce divides the relics' number per unit entropy by e^(3N)
+  (reheating to a lower temperature lowers N_required and N_max by the same amount).
+  Most generous start: relic mass density equal to the radiation density at the bounce, f = 1,
+  so Y_b = n/s <= (3/4) T_b / M. Today: Y_0 = n_0/s_0.
+  observable volume 1.185e+13 Mpc^3; one relic in it: Y_0 = 9.93e-91; census low end 1e-6/Mpc^3: Y_0 = 1.18e-83
+  T_b (GeV)   N_req   N_max(one 1e4 Msun relic)  gap   N_max(census, 1e4 Msun)  gap
+      3e-03    18.86    20.19                     -1.33    14.76                    +4.10
+      1e-02    20.07    20.59                     -0.52    15.16                    +4.91
+      2e-01    23.58    21.67                     +1.91    16.24                    +7.34
+      1e+00    25.02    22.13                     +2.89    16.70                    +8.32
+      1e+03    31.96    24.43                     +7.53    19.00                   +12.96
+      1e+10    48.08    29.80                    +18.28    24.37                   +23.71
+      1e+16    61.90    34.41                    +27.49    28.98                   +32.92
+      1e+19    68.81    36.71                    +32.09    31.28                   +37.52
+  one 1e4 Msun relic: inflation cannot have made the sky uniform for any bounce hotter than 21.96 MeV (f = 1, the most generous case)
+  parent with one heavy hole per galaxy (1e-2/Mpc^3 at its own T = 2.7 K) and n_0 = 1e-06: entropy may grow at most 1e+04 times, so N <= 3.07
+  parent with one heavy hole per galaxy (1e-2/Mpc^3 at its own T = 2.7 K) and n_0 = 1e-04: entropy may grow at most 1e+02 times, so N <= 1.54
+
+B: LEAST DURATION OF A CONTRACTING PHASE THAT MAKES THE SKY UNIFORM WITHOUT INFLATION
+  Entropy conserved through the bounce, so a = T0/T on both sides below ~100 keV.
+  Contracting phase: H^2 = H0^2 (Or a^-4 + r Om a^-3), r = its matter per photon / ours
+  (r = 1 if dark matter and baryons came through the bounce). Opposite points of the last
+  scattering sphere share a past if the comoving horizon made before the bang is at least
+  chi_* - chi_rec = 13864.3 - 280.1 = 13584.2 Mpc
+  P7 numeric horizon integral = closed form (r = 1, a = 0.5), ratio: PASS  1.000000
+  P8 numeric time integral = closed form (r = 0.3, a = 0.2), ratio: PASS  1.000000
+  D4 (1/a for 1/a^2 in the horizon integrand) caught: YES
+   r      coldest T needed   time from then to the bounce   phys. Hubble radius then
+   0.00   T <=   92.994 K        >=   0.649 Gyr                       1.30 Gly
+   0.01   T <=   74.359 K        >=   0.758 Gyr                       1.35 Gly
+   0.10   T <=   26.523 K        >=   1.734 Gyr                       2.66 Gly
+   0.30   T <=   10.917 K        >=   3.904 Gyr                       5.88 Gly
+   1.00   T <=    3.568 K        >=  11.497 Gyr                      17.25 Gly
+   3.00   T <=    1.221 K        >=  33.192 Gyr                      49.79 Gly
+  r = 1: the whole history is at least 13.79 + 11.50 = 25.3 Gyr; the region causally tied to us then has comoving radius >= 14144 + 13584 Mpc = 1.96 x the observable radius
+
+C: BLACK-HOLE UNIVERSE WITH A SMOOTH DUST EDGE
+  junction gives M = R**3*(8*pi*G*rho + Lambda - Lambda_x)/(6*G)
+  P9 equal Lambda inside and out gives M = (4 pi/3) rho R^3: PASS
+  D5 (Lambda_x R^2 without the 1/3) caught: YES
+  Nariai maximum for our own Lambda: 2.161e+22 Msun; matter inside our particle horizon 4.707e+23 Msun; ratio 21.8
+  so with the same Lambda outside (needed for a smooth dust edge) no black hole can hold what we see;
+  a parent needs Lambda_P/Lambda <= 2.11e-03 and a wall at the edge (bubble universe)
+
+D: HOW MATURE COULD THE EARLIER PHASE HAVE BEEN
+  local black-hole density 4.265e+05 Msun/Mpc^3 = 1.27e-05 of the dark matter
+  Eddington-limited CMB bound 3e-9 (Serpico et al., up to a few 1e4 Msun) is 4244 times lower:
+  a parent as mature as our universe today, carried 1:1, is excluded; it held <= 2.4e-04 of today's black-hole fraction, or the bounce diluted its holes
+
+E: GROWTH CLOCK (least time to grow a relic from a stellar seed, Eddington limited)
+  final mass   seed   eps=0.057  eps=0.1  eps=0.2  eps=0.3   (Gyr, duty cycle 1; halve duty -> double)
+      1e+05     10      0.25     0.46     1.04     1.78
+      1e+05    100      0.19     0.35     0.78     1.33
+      5e+07     10      0.42     0.77     1.74     2.98
+      5e+07    100      0.36     0.66     1.48     2.53
+      1e+10     10      0.56     1.04     2.33     4.00
+      1e+10    100      0.50     0.92     2.07     3.56
+
+F: DISCOVERY ZONE (no post-bang seed reaches it at the Eddington limit, duty cycle 1)
+  eps    z     t(z) Gyr   largest post-bang mass reachable (Msun)
+  0.057  7.04   0.7529    1.02e+16
+  0.057 10.00   0.4701    3.14e+11
+  0.057 15.00   0.2675    1.85e+08
+  0.057 20.00   0.1776    6.79e+06
+  0.057 25.00   0.1287    1.13e+06
+  0.100  7.04   0.7529    9.81e+10
+  0.100 10.00   0.4701    3.45e+08
+  0.100 15.00   0.2675    6.03e+06
+  0.100 20.00   0.1776    1.00e+06
+  0.100 25.00   0.1287    1.31e+05
+  QSO1 (5e7 Msun, z = 7.04, t = 0.753 Gyr) needs a seed at the bang of >= 1.47e+01 Msun at eps = 0.1: inside the reachable region, not a proof
+
+G: IF STELLAR COLLAPSE BOUNCES AT THE COSMIC DENSITY: lightest black hole -> bounce
+  M_min 2.5 Msun: rho_b 2.80e+19 kg/m^3, T_b 382 MeV (g* 17.25) / 278 MeV (g* 61.75)
+  M_min 3.0 Msun: rho_b 1.94e+19 kg/m^3, T_b 348 MeV (g* 17.25) / 253 MeV (g* 61.75)
+  M_min 4.5 Msun: rho_b 8.63e+18 kg/m^3, T_b 285 MeV (g* 17.25) / 207 MeV (g* 61.75)
+  M_min 5.0 Msun: rho_b 6.99e+18 kg/m^3, T_b 270 MeV (g* 17.25) / 196 MeV (g* 61.75)
+
+plant failures: 0

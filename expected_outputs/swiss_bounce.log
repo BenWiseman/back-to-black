@@ -1,0 +1,35 @@
+PLANTS (G = c = hbar = 1)
+  P1 alpha = 3/(2 pi G rho_c): PASS  1.166329672 vs 1.166329672
+  P2 M_min = (4/(3 sqrt3)) sqrt(alpha) = LMY Eq. 8: PASS  0.8313593233 vs 0.8313593233 Planck masses
+  P3 horizons exist just above M_min, not just below: PASS  M_min = 0.769800 sqrt(alpha)/G
+  D1 (2 in place of 4) caught by P3: YES
+  P4 min Hubble-sphere mass = M_min, at rho_b/4: PASS  min 0.7698003589 at rho = 0.25000000 rho_b; M_min 0.7698003589
+  mass inside the smallest Hubble radius (rho_b/2) = 1.299038 M_min = 4.000000 M_H(rho_b); threshold M_min = 3.079201 M_H(rho_b)
+  D2 (classical H) caught by P4: YES (classical Hubble-sphere mass falls to 2.50e-04 and keeps falling)
+  P5 along the edge 1 - F(R) = 1 - R^2 H^2: PASS  max rel. diff 1.31e-12
+  P6 edge at rho_b sits at r_b = (alpha M/2)^(1/3): PASS  1.5182944859
+  P7 rho = rho_b/(1 + 6 pi rho_b tau^2) solves H^2 = (8pi/3) rho (1 - rho/rho_b): PASS  max |diff| 1.6e-07
+
+EDGE THROUGH THE BOUNCE (tau = cosmic time, bounce at tau = 0)
+  M = 10.0 M_min: regions A -> B -> C -> B' -> A; horizons r- = 1.6266, r+ = 15.3797; r_b = 1.5672; |R H - 1| at crossings <= 4.3e-03
+    sequence for 10.0 M_min: PASS  ['A', 'B', 'C', "B'", 'A']
+  M =  1.2 M_min: regions A -> B -> C -> B' -> A; horizons r- = 1.0038, r+ = 1.6615; r_b = 0.7730; |R H - 1| at crossings <= 4.3e-04
+    sequence for 1.2 M_min: PASS  ['A', 'B', 'C', "B'", 'A']
+  M =  0.8 M_min: regions A; no horizons
+    sequence for 0.8 M_min: PASS  ['A']
+
+PHYSICAL THRESHOLDS
+  (d) M_min / M_H(rho_b) = 16/(3 sqrt 3): PASS  3.0792014357
+  loop quantum cosmology (gamma 0.2375): M_min = 0.831 m_P = 1.809e-08 kg
+  T_b = 1.8 MeV (g* 10.75)     rho_b = 8.614e+09 kg/m^3  M_H = 4.625e+04  M_min = 1.424e+05 Msun
+  T_b = 4 MeV (g* 10.75)       rho_b = 2.101e+11 kg/m^3  M_H = 9.366e+03  M_min = 2.884e+04 Msun
+  T_b = 150 MeV (g* 17.25)     rho_b = 6.666e+17 kg/m^3  M_H = 5.258e+00  M_min = 1.619e+01 Msun
+  T_b = 1 GeV (g* 61.75)       rho_b = 4.713e+21 kg/m^3  M_H = 6.253e-02  M_min = 1.925e-01 Msun
+  H = 1.1e9 GeV bounce            M_H = 121 kg  M_min = 372 kg
+
+(f) universal bounce density: lightest black hole M_l needs M_min(rho_b) <= M_l
+  M_l = 2.5 Msun: rho_b >= 2.796e+19 kg/m^3  (T = 382 MeV at g* 17.25; T = 278 MeV at g* 61.75)
+  M_l = 3.0 Msun: rho_b >= 1.941e+19 kg/m^3  (T = 348 MeV at g* 17.25; T = 253 MeV at g* 61.75)
+  M_l = 5.0 Msun: rho_b >= 6.989e+18 kg/m^3  (T = 270 MeV at g* 17.25; T = 196 MeV at g* 61.75)
+
+plant failures: 0

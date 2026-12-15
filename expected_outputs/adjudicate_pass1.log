@@ -1,0 +1,67 @@
+O1 (C3a). Objection: LQC has rho_c = 3/(8 pi G gamma^2 l_p^2), so alpha = 3/(2 pi G rho_c) fails.
+  objection's rho_c / paper's rho_c = 5.169328; area gap 4 sqrt3 pi gamma = 5.169328
+  P rho_c = 3/(8 pi G gamma^2 Delta), Delta the area gap, gives the paper's rho_c: PASS  
+  P alpha = 3/(2 pi G rho_c) with the paper's own rho_c and alpha: PASS  
+  D same relation with the objection's rho_c caught: YES  
+
+O2 (C3d). Objection: H_max^2 = (4 pi G/3) rho_c, so M_min = (8 sqrt2/(3 sqrt3)) c^3/(2 G H_max).
+  peak at rho = 0.500000 rho_b; H_max/H_cl(rho_b) = 0.500000 (letter 1/2; objection 1/sqrt2 = 0.707107)
+  P H_max = c/sqrt(alpha): PASS  
+  P M_min = (8/(3 sqrt3)) c^3/(2 G H_max): PASS  
+  P M_min = (16/(3 sqrt3)) c^3/(2 G H_cl): PASS  
+  D objection's coefficient 8 sqrt2/(3 sqrt3) caught: YES  
+
+O3 (C2). Objection: the Einstein-Straus edge criterion depends on density contrast and initial radius.
+  Junction: the vacuole mass is the dust removed, M = (4 pi/3) rho R^3; the edge is comoving.
+  P 2GM/(c^2 R) = (R H/c)^2 at the edge, any rho and R: PASS  max rel diff 5.6e-16
+  P M/M_H = (R H/c)^3, so M > M_H iff R > c/H: PASS  max rel diff 7.8e-16
+
+O4 (C4). Objection: a 5e7 Msun hole re-enters in the matter era, so about 5.5 minutes.
+  omega_gamma = 2.4730e-05; z_eq = 3418; horizon mass at equality = 2.93e+17 Msun
+  5e7 Msun: M_H(t) = c^3 t/G reaches it at t = 246 s, horizon mass 5.9e+09 times smaller than at equality
+  P omega_gamma = 2.47e-5 for T0 = 2.7255 K: PASS  2.47298e-05
+  5e7 Msun re-enters deep in the radiation era: PASS  
+
+O5 (C6). Objection: the conformal Weyl square scales as Omega^-2, so no divergence follows.
+  P Schwarzschild Weyl square = 48 M^2/r^6: PASS  
+  P metric Omega^2 g: Weyl square = Omega^-4 x 48 M^2/r^6 (Omega depends on t and r): PASS  ratio 0.0180914 vs Omega^-4 0.0180914; ratio 0.00622704 vs Omega^-4 0.00622704; ratio 0.00186818 vs Omega^-4 0.00186818
+  D objection's Omega^-2 caught: YES  
+  Vacuole edge at R = a r_v, conformal metric g/a^2: Weyl square = a^4 x 48 M^2/(a r_v)^6 = 48 M^2/(a^2 r_v^6)
+    a = 1e-01: 4.800e+03 (M = r_v = 1)
+    a = 1e-02: 4.800e+05 (M = r_v = 1)
+    a = 1e-03: 4.800e+07 (M = r_v = 1)
+    a = 1e-04: 4.800e+09 (M = r_v = 1)
+
+O6 (C8). Objection: S_BH(1e4 Msun) = 1.0e77 k_B, so one hole is 4e-11 of the photon+neutrino entropy.
+  P S_BH(1 Msun) = 1.05e77: PASS  1.0490e+77
+  P s_0 = 2891 per cm^3: PASS  2891.3
+  S_BH(1e4 Msun) = 1.049e+85 k_B; S_BH(1e5 Msun) = 1.049e+87 k_B
+  D entropy linear in M (S(1e4) = 1e4 S(1)) caught: YES  
+  seeds 1e+04 Msun at 1e-06/Mpc^3: n S_BH / s_0 = 123 (same volume)
+  seeds 1e+05 Msun at 1e-04/Mpc^3: n S_BH / s_0 = 1.23e+06 (same volume)
+
+O7 (C3f). Objection: rho ~ 1.9e19 kg/m^3 means a radiation temperature of 0.6-0.8 GeV.
+  g* =  1.00: T = 710 MeV
+  g* =  2.00: T = 597 MeV
+  g* = 10.75: T = 392 MeV
+  g* = 17.25: T = 348 MeV
+  g* = 61.75: T = 253 MeV
+
+=== Objections new in the self-attack pass (pitch_m31f_pass2.md) ===
+
+O8 (C6). Pass 2: raising four indices gives Omega^-8, so the Weyl square scales as Omega^-6.
+  D pass-2 Omega^-6 caught: YES  
+  (raising four indices gives Omega^-8, but C~_abcd already carries Omega^2: net Omega^-6 on C^abcd, Omega^-4 on C^2)
+
+O9 (C5). Pass 2: rho_m/rho_r ~ a_eq/a_e, so the letter's f_m (a_e/a_eq) is inverted; and 2e-12 misses the full-grown relic.
+  M = 1e+04: a_e/a_eq = 1.561e-07; rho_m/rho_r at a_e = 1.561e-07; t_e = 0.04976 s; f_m (a_e/a_eq) = 3.93e-20; pass-2 form f_m (a_eq/a_e) = 1.61e-06
+  M = 1e+05: a_e/a_eq = 4.902e-07; rho_m/rho_r at a_e = 4.902e-07; t_e = 0.4903 s; f_m (a_e/a_eq) = 1.24e-16; pass-2 form f_m (a_eq/a_e) = 5.14e-04
+  M = 5e+07: a_e/a_eq = 1.099e-05; rho_m/rho_r at a_e = 1.099e-05; t_e = 246.3 s; f_m (a_e/a_eq) = 1.38e-12; pass-2 form f_m (a_eq/a_e) = 1.15e-02
+  P rho_m/rho_r = a/a_eq (matter dilutes one power of a slower): PASS  
+
+O10 (C7). Pass 2: LRD numbers are comoving, so divide by the dark-matter density at z = 4-9.
+  z = 4: comoving/comoving 3.003e-10; proper/proper 3.003e-10; pass-2 mix 2.402e-12
+  z = 9: comoving/comoving 3.003e-10; proper/proper 3.003e-10; pass-2 mix 3.003e-13
+  P fraction of a conserved population is the same at every epoch: PASS  
+
+plant failures: 0

@@ -1,0 +1,32 @@
+PLANTS
+  K1 M_min at 4 MeV, g* 10.75 = 2.8841e4 Msun (letter_numbers.log K1): PASS  28841
+  K1 wrong (4/(3 sqrt3) for 16/(3 sqrt3)) caught: YES  (7210)
+  K2 rho_b for M_min = 2.956 Msun is 2e19 kg/m^3 (letter_numbers.log N1 example): PASS  1.9997e+19
+  K2 wrong (rho proportional to 1/M, not 1/M^2) caught: YES  (2.365e+19)
+  K3 T_of_rho inverts rho_of_T at 150 MeV, g* 17.25: PASS  150.0000
+  K4 pure-matter floor 10.848 Gyr (closing_numbers.log K6): PASS  10.848
+  K5 F = 1 with our Lambda, 12.072 Gyr (ideation_routes2.log line 64): PASS  12.072
+  K5 wrong (Lambda dropped) caught: YES  (11.5)
+  K6 X for 1e4 Msun seeds at 4.1 MeV = 4.133e6 (letter_numbers.log N3): PASS  4.1335e+06
+
+E1: GW230529 PRIMARY AS A BLACK HOLE, WITH ONE BOUNCE DENSITY FOR COSMOLOGY AND COLLAPSE
+  rho_b >= rho(M_min = m); temperature for g* 61.75 (free quarks and gluons, valid above ~155 MeV)
+  and g* 17.25 (hadron gas, valid below it), to show which is self-consistent
+  m = 2.5 Msun: rho_b >= 2.796e+19 kg/m^3; T_b >=  277.5 MeV (g* 61.75, consistent) or  381.7 MeV (g* 17.25, INCONSISTENT)
+  m = 3.0 Msun: rho_b >= 1.941e+19 kg/m^3; T_b >=  253.3 MeV (g* 61.75, consistent) or  348.5 MeV (g* 17.25, INCONSISTENT)
+  m = 4.5 Msun: rho_b >= 8.629e+18 kg/m^3; T_b >=  206.8 MeV (g* 61.75, consistent) or  284.5 MeV (g* 17.25, INCONSISTENT)
+  m = 5.0 Msun: rho_b >= 6.989e+18 kg/m^3; T_b >=  196.2 MeV (g* 61.75, consistent) or  269.9 MeV (g* 17.25, INCONSISTENT)
+  spread near the crossover, g* = 40: T_b >= 230.6 MeV (4.5 Msun), 309.3 MeV (2.5 Msun)
+  spread near the crossover, g* = 50: T_b >= 218.1 MeV (4.5 Msun), 292.6 MeV (2.5 Msun)
+
+E2: SEEDS FOR THE LITTLE RED DOTS AGAINST THE INFLATION CEILING
+  seeds of 1e+04 Msun, T_reh 4.10 MeV: total 1.1853e+12 Msun, X = 4.1335e+06; inflation's share at most 27.72 Mpc of 13584.2 Mpc = 0.204 per cent
+  seeds of 1e+04 Msun, T_reh 5.96 MeV: total 1.1853e+12 Msun, X = 8.7346e+06; inflation's share at most 21.60 Mpc of 13584.2 Mpc = 0.159 per cent
+  seeds of 1e+05 Msun, T_reh 4.10 MeV: total 1.1853e+13 Msun, X = 4.1335e+07; inflation's share at most 12.86 Mpc of 13584.2 Mpc = 0.095 per cent
+  seeds of 1e+05 Msun, T_reh 5.96 MeV: total 1.1853e+13 Msun, X = 8.7346e+07; inflation's share at most 10.02 Mpc of 13584.2 Mpc = 0.074 per cent
+
+E3: CONTRACTION FLOORS WITH OUR OWN LAMBDA IN THE PARENT (r = 1)
+  no Lambda: F -> infinity 10.848 Gyr; F = 1 11.497 Gyr
+  our Lambda: F -> infinity 11.326 Gyr; F = 1 12.072 Gyr
+
+plant failures: 0

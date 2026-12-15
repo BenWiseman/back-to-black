@@ -1,0 +1,80 @@
+1. g* across the QCD crossover (Borsanyi et al. Table S2)
+  g_rho(    4.0 MeV): spline  10.75, natural spline  10.75, linear in log T  10.74
+  g_rho(    6.8 MeV): spline  10.76, natural spline  10.76, linear in log T  10.75
+  g_rho(  150.0 MeV): spline  26.96, natural spline  26.96, linear in log T  27.08
+  g_rho( 1000.0 MeV): spline  73.48, natural spline  73.48, linear in log T  73.48
+  M_min(4 MeV, g* 10.75) reproduces letter_numbers_fold1.log: PASS  28841.3 vs 28841.3
+  M_min(    4.0 MeV) with lattice g*  10.75: 2.885e+04 Msun
+  M_min(    6.8 MeV) with lattice g*  10.76: 9976 Msun
+  M_min(  150.0 MeV) with lattice g*  26.96: 12.95 Msun
+  M_min( 1000.0 MeV) with lattice g*  73.48: 0.1765 Msun
+  lattice g*(150 MeV) lies between the bracketing rows 24.07 and 29.84: PASS  26.96
+  lattice M_min(150 MeV) is about 13 Msun: PASS  12.95
+  deliberate failure, the letter's 'about 17 at 150 MeV' read as the lattice value: caught  lattice 27.0
+  pion-gas g* 16.836 gives the old 16 Msun: PASS  16.39
+  lattice M_min(1 GeV) is about 0.18 Msun: PASS  0.1765
+  GW230529: least bounce density for each primary mass, and the temperature with lattice g*(T)
+  rho_b for 4.5 Msun reproduces letter_numbers_fold1.log: PASS  8.6286e+18
+    m = 4.5 Msun: T_b > 206.8 MeV (g* 61.75), 224.5 MeV (lattice g*(T) = 44.50)
+      lattice bound for 4.5 Msun is hotter than the free-gas bound: PASS  
+  rho_b for 2.5 Msun reproduces letter_numbers_fold1.log: PASS  2.7957e+19
+    m = 2.5 Msun: T_b > 277.5 MeV (g* 61.75), 290.7 MeV (lattice g*(T) = 51.28)
+      lattice bound for 2.5 Msun is hotter than the free-gas bound: PASS  
+
+2. Entropy of the seeds against photons and neutrinos (letter_numbers.log)
+  seeds are counted one per little red dot (f_DM rises 10x from 1e4 to 1e5 Msun): PASS  10.0000
+  so the entropy ratio rises 100x, S ~ M^2 at fixed number: PASS  100.000
+  deliberate failure, MiMo's fixed-total-mass reading (10x): caught  ratio 100.0
+
+3. Weyl invariant of f = 1 - 2m/r + q/r^4 (G = c = 1), computed from the metric
+  Schwarzschild gives 48 m^2/r^6: PASS  48*m**2/r**6
+  Reissner-Nordstrom gives 48 (m r - Q^2)^2 / r^8: PASS  
+  LMYZ exterior gives 48m^2/r^6 - 240mq/r^9 + 300q^2/r^12 (MiMo's formula): PASS  
+  deliberate failure, Schwarzschild value for the LMYZ exterior: caught  
+  at the dust bounce radius r_b = (alpha m/2)^(1/3) the invariant is 16x Schwarzschild: PASS  16
+  GR hole: rescaled invariant a^4 C^2 at the edge = 48 m^2/(a^2 r_v^6), diverges as a -> 0: PASS  
+  with the q/r^4 term it diverges faster, as a^-8 (limit of a^8 x rescaled invariant is finite, nonzero): PASS  300*q**2/r_v**12
+
+4. Inflation ceiling (S2) against the horizon mass at reheating
+  today's Hubble volumes inside our particle horizon: (chi_0 H0/c)^3 = 32.157
+  M_lim = M_H(T_reh) (chi_0 H0/c)^3 at T_reh = 4 MeV: PASS  M_H = 9367 Msun, M_lim = 3.013e+05 Msun, relative difference 1.9e-04
+  M_lim = M_H(T_reh) (chi_0 H0/c)^3 at T_reh = 10 MeV: PASS  M_H = 1499 Msun, M_lim = 4.82e+04 Msun, relative difference 1.9e-04
+  M_lim = M_H(T_reh) (chi_0 H0/c)^3 at T_reh = 100 MeV: PASS  M_H = 6.253 Msun, M_lim = 201.1 Msun, relative difference 1.9e-04
+  deliberate failure, the same identity with the distance to last scattering in place of chi_0: caught  
+
+5. Contraction floor (S3)
+  coefficient (c/H0)/chi_need = 0.3274; the bound is empty below X = 0.0351
+  floor's X^(-1/3) coefficient is the closing's 0.33: PASS  0.3274
+  more radiation in the parent (F = 1) raises the floor above pure matter (F -> infinity): PASS  11.497 > 10.848 Gyr
+  integrals: I_matter 0.5063, I_radiation 0.4009, J_matter 0.6667, J_radiation 0.5000
+  matter: direct integration from the bounce reproduces I - 2: PASS  -1.493668 vs -1.493668
+  deliberate failure, the same with the GR stretch from a = 0 left out: caught  
+  bounce at 4 MeV: horizon change -5.72 kpc (matter), -0.0128 kpc (radiation); time change -3.1e-10 s, +5.33e-10 s; largest |change| / chi_need = 4.2e-07
+  the factor 1 - rho/rho_b changes chi by under 10 kpc for a 4 MeV bounce: PASS  
+  and the floor's time by under a second: PASS  
+  bounce at 40 MeV: horizon change -1.18 kpc (matter), -0.00123 kpc (radiation); time change -2.75e-12 s, +4.72e-12 s; largest |change| / chi_need = 8.7e-08
+  4 MeV bounce, matter share 1.00 of rho_b: horizon change -5.725 kpc
+  4 MeV bounce, matter share 0.75 of rho_b: horizon change -2.978 kpc
+  4 MeV bounce, matter share 0.50 of rho_b: horizon change -2.191 kpc
+  4 MeV bounce, matter share 0.25 of rho_b: horizon change -1.560 kpc
+  4 MeV bounce, matter share 0.10 of rho_b: horizon change -1.095 kpc
+  4 MeV bounce, matter share 0.01 of rho_b: horizon change -0.496 kpc
+  every mix of matter and radiation at a 4 MeV bounce shortens chi by under 6 kpc: PASS  largest 5.72 kpc
+
+6. Width of the parent region that shaped our sky
+  (chi_0 + chi_need)/chi_0 = (14144.4 + 13584.2)/14144.4 = 1.9604, cubed 7.534
+  MiMo's reading 2 chi_need / D = 2 x 13584.2/13864.3 = 1.9596 (a diameter over a radius; it agrees only by coincidence)
+  the letter's 1.96 is a radius over a radius: PASS  
+
+7. Points raised in MiMo's second pass
+  Carr-Coley: mean density 3M/(4 pi R_S^3) = rho_b gives exactly M_H(rho_b): PASS  sqrt(6)*c**3/(8*sqrt(pi)*G**(3/2)*sqrt(rho_b))
+  deliberate failure, the same with R_S = GM/c^2: caught  
+  M = 1 M_min: outer horizon area / Schwarzschild area = 0.562504
+  at the threshold the area ratio is MiMo's 9/16: PASS  0.5625
+  M = 1.01 M_min: outer horizon area / Schwarzschild area = 0.626392
+  M = 2 M_min: outer horizon area / Schwarzschild area = 0.943265
+  at twice the threshold the Bekenstein-Hawking formula is within 6%: PASS  
+  M = 10 M_min: outer horizon area / Schwarzschild area = 0.997885
+  M = 3000 M_min: outer horizon area / Schwarzschild area = 1.000000
+
+failures: 0

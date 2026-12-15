@@ -1,0 +1,168 @@
+1. A collapsed star inside a vacuole (E M2 iv, F 1a)
+  k = 1.2: r_b = 0.8368, r_- = 1.0866, r_+ = 1.7986 GM/c^2; Killing time from the turning point to r_- - eps(r_- - r_b): 4.609, 9.541, 14.474 for eps = 1e-3, 1e-6, 1e-9
+  k = 1.2: the time grows as ln(1/eps) / |f'(r_-)|, so each geodesic spans all Killing time inside r_-: PASS  slope x |f'(r_-)| = 1.00000
+    delays 5.713 and 17.14 GM/c^3 (4 and 12 over kappa_-): they meet at r = 1.083680 and 1.086614 GM/c^2, relative Lorentz factors 479.8 and 1.464e+06
+  k = 1.2: the Lorentz factor grows as exp(kappa_- x delay): PASS  growth rate 0.7023 against kappa_- = 0.7002 c^3/GM
+  k = 10.0: r_b = 0.2036, r_- = 0.2113, r_+ = 1.9979 GM/c^2; Killing time from the turning point to r_- - eps(r_- - r_b): 0.069, 0.129, 0.189 for eps = 1e-3, 1e-6, 1e-9
+  k = 10.0: the time grows as ln(1/eps) / |f'(r_-)|, so each geodesic spans all Killing time inside r_-: PASS  slope x |f'(r_-)| = 1.00000
+    delays 0.06929 and 0.2079 GM/c^3 (4 and 12 over kappa_-): they meet at r = 0.210898 and 0.211301 GM/c^2, relative Lorentz factors 41.7 and 1.258e+05
+  k = 10.0: the Lorentz factor grows as exp(kappa_- x delay): PASS  growth rate 57.8116 against kappa_- = 57.7267 c^3/GM
+  deliberate failure, growth as exp(2 kappa_- x delay): caught
+2. Surface gravities at rho_b = 8.629e18 kg/m^3 (M_min = 4.5 Msun), E m3
+  10 Msun: kappa_-/kappa_+ = 18.5, r_b/r_- = 0.88165
+  10000 Msun: kappa_-/kappa_+ = 3.88e+05, r_b/r_- = 0.99907
+  kappa_-/kappa_+ = 3.9e5 and r_b/r_- = 0.999 at 1e4 Msun: PASS  
+  100000 Msun: kappa_-/kappa_+ = 8.39e+06, r_b/r_- = 0.99980
+3. Mass inside the edge in a radiation contraction (E M3)
+  for an edge moving with the fluid, dm/dt = -4 pi R^2 p H R (compression, no inflow): PASS  9.056844 vs 9.056844
+  deliberate failure, dm/dt = -4 pi R^2 rho H R: caught
+  compression alone from M = M_H to the bounce: (M/M_H(rho_b))^(1/2) = 82.7 for 1e4 Msun at 8.629e18 kg/m^3; 1.84e+21 at 0.41 rho_Pl
+  compression factor for 1e4 Msun at rho_b = 8.6e18 is 83: PASS  82.72
+  deliberate failure, compression factor (M/M_H)^(1/4): caught
+  corrected (3 c_s/R + |H|): growth 35.1, 388, 3.92e+04, 3.92e+06 at s/s_e = 1e-2, 1e-4, 1e-8, 1e-12; text's (6 c_s/R): 13.1, 18.6, 20.3, 20.4
+  the corrected equation has no limit (3.9e6 by s/s_e = 1e-12) while the text's levels off at 20.4: PASS  
+4. Contraction floor with the energy of today's radiation in the parent (F 2)
+  pure matter 10.848 Gyr; radiation carried as radiation (F = 1) 11.497 Gyr
+  bounce at 8.629e18 kg/m^3 with today's radiation: a_b = 5.49e-13, radiation/matter there 5.32e+08
+  radiation outweighs matter at that bounce by 5.3e8: PASS  
+  carried by a stiff component released at the bounce: 10.8476 Gyr
+  a stiff carrier keeps the floor at the matter value (10.848 Gyr): PASS  10.8476 vs 10.8476
+  deliberate failure, stiff carrier equal to the radiation floor: caught
+  dust decaying at 1.8 MeV: comoving density 3.14e+06 Omega_m, floor 3.41e+16 yr, lifetime about 1/H = 0.456 s
+  a dust reservoir decaying at 1.8 MeV holds 3.1e6 Omega_m and gives about 3.4e16 yr: PASS  
+  such dust lives under a second, so it cannot last through a contraction of billions of years: PASS  0.456 s
+  dust decaying at 4.0 MeV: comoving density 6.98e+06 Omega_m, floor 7.57e+16 yr, lifetime about 1/H = 0.0923 s
+  dust + Lambda: most comoving horizon 19.53 Gpc (numerical 19.53); falls below 13.58 Gpc once dust exceeds 2.970 Omega_m
+  closed form for the most horizon matches the integral: PASS  
+  scale chi_need inside one Hubble radius: a_c = 2.938, floor 86.78 Gyr; with Lambda the comoving Hubble radius never exceeds 5.065 Gpc (at a = 0.613)
+  the Hubble-radius form of the floor is 8 times the light-cone form (86.8 Gyr): PASS  
+  with our Lambda the comoving Hubble radius peaks at 5.06 Gpc: PASS  5064.9 Mpc
+  dark matter alone (Omega_c = 0.2642): floor 9.0967 Gyr
+  dark-matter-only floor rounds to 9.10 Gyr: PASS  9.0967
+5. When the sound waves of re-entry damp (F 4a)
+  photon diffusion wavenumber k_D = 4.062e-06 (1+z)^(3/2) Mpc^-1 (radiation era, fully ionised)
+  k_D coefficient is 4.07e-6 Mpc^-1: PASS  
+  1e+06 Msun: re-entry at 4.93 s, comoving wavenumber 4.75e+03 Mpc^-1, damps at 1+z = 1.11e+06
+  5e+07 Msun: re-entry at 246 s, comoving wavenumber 671 Mpc^-1, damps at 1+z = 3.01e+05
+  waves from a QSO1-mass relic damp at 1+z of about 3e5, inside the mu era: PASS  
+  deliberate failure, diffusion scale growing as (1+z) instead of (1+z)^(3/2): caught
+  energy bound: heat fraction for QSO1-mass relics 1.38e-13 (letter_numbers.log), so mu <= 1.4 x that = 1.93e-13, against the FIRAS limit 9e-5
+  the energy bound keeps mu below 2e-13: PASS  1.93e-13
+6. Bondi rate over Eddington rate at z = 1000 (F minor 3)
+  10000 Msun: 0.0277 to 0.0935 (effective speed 30 to 20 km/s, efficiency 0.1)
+  5e+07 Msun: 139 to 467 (effective speed 30 to 20 km/s, efficiency 0.1)
+  a QSO1-mass relic would accrete at 140 to 470 times the Eddington rate: PASS  
+7. Numbers quoted in the revision
+  10 Msun: kappa_- = 4.396 c^3/GM = 8.924e+04 per second; kappa_+ = 0.2379 c^3/GM; ratio 18.48
+  kappa_- for 10 Msun is 8.9e4 per second: PASS  8.924e+04
+  deliberate failure, kappa_- quoted from the outer horizon instead: caught
+  kappa_-/kappa_+ is 18 at 10 Msun: PASS  18.479
+  10000 Msun: kappa_- = 9.689e+04 c^3/GM = 1.967e+06 per second; kappa_+ = 0.25 c^3/GM; ratio 3.876e+05
+  M_min = 10.0 Msun needs rho_b > 1.747e+18 kg/m^3 = 6.52 times nuclear saturation (2.68e+17 kg/m^3)
+  M_min = 5.0 Msun needs rho_b > 6.989e+18 kg/m^3 = 26.1 times nuclear saturation (2.68e+17 kg/m^3)
+  M_min = 4.5 Msun needs rho_b > 8.629e+18 kg/m^3 = 32.2 times nuclear saturation (2.68e+17 kg/m^3)
+  M_min = 2.5 Msun needs rho_b > 2.796e+19 kg/m^3 = 104 times nuclear saturation (2.68e+17 kg/m^3)
+  10 Msun needs rho_b > 1.75e18 kg/m^3, 6.5 times saturation: PASS  
+  GW230529 bounds are 32 and 104 times saturation: PASS  
+  horizon mass c^3/(2GH) at 4.0 MeV: 9367 Msun
+  relics above 9.4e3 Msun re-enter after a decay at 4 MeV: PASS  
+  horizon mass c^3/(2GH) at 1.8 MeV: 4.626e+04 Msun
+  stiff carrier minus pure matter: -0.0000 Myr
+  a stiff carrier reaches the pure-matter floor to within 0.1 Myr: PASS  
+  a sky smooth to 1e-5 after growth by 3.56e22 needs starting contrasts below 2.81e-28
+  starting contrasts below 3e-28: PASS  
+8. Collision laws, the event horizon, the early expansion and a general inflation bound
+  M = M_min, delay 100 GM/c^3: contact at r = 1.48052780, Gamma = 5729.6, Gamma/(Delta/r_*)^2 = 1.28916
+  M = M_min, delay 1000 GM/c^3: contact at r = 1.49780322, Gamma = 4.6442e+05, Gamma/(Delta/r_*)^2 = 1.04495
+  M = M_min, delay 10000 GM/c^3: contact at r = 1.49977575, Gamma = 4.4724e+07, Gamma/(Delta/r_*)^2 = 1.00628
+  at M = M_min the boost grows as (Delta/r_*)^2: PASS  1.00628
+  deliberate failure, the boost at M = M_min growing as Delta/r_* only: caught
+  0.8 M_min: f is least at r = 1.74060, f = 0.13823 = 1 - k^(2/3) = 0.13823; largest boost over all delays 13.4690
+  below M_min the boost never exceeds 2/(1 - k^(2/3)) - 1 = 13.47 at k = 0.8: PASS  
+  10 Msun, delay 6/kappa_-: Gamma = 822.83, Gamma exp(-kappa_- Delta) = 2.03959
+  10 Msun, delay 9/kappa_-: Gamma = 16573, Gamma exp(-kappa_- Delta) = 2.04531
+  10 Msun, delay 12/kappa_-: Gamma = 3.3293e+05, Gamma exp(-kappa_- Delta) = 2.04559
+  Gamma exp(-kappa_- Delta) settles to a constant: PASS  2.04531, 2.04559
+  a delay of 1 ms is 20.3 GM/c^3, kappa_- Delta = 89.24, so Gamma = 10^39.07
+  a 1 ms delay at 10 Msun gives kappa_- Delta = 89 and Gamma near 1e39: PASS  39.07
+  deliberate failure, kappa_- Delta for 1 ms taken from kappa_+ instead: caught
+  ingoing light from the edge's turning sphere reaches r = 0 after a finite Killing time:
+    k = 1.2: int_0^r_b dr/f = 0.121003 GM/c^3 (from 1e-3 r_b: 0.121003)
+  k = 1.2: the ingoing ray reaches the singularity at finite Killing time: PASS  
+    k = 10: int_0^r_b dr/f = 0.0133774 GM/c^3 (from 1e-3 r_b: 0.0133774)
+  k = 10: the ingoing ray reaches the singularity at finite Killing time: PASS  
+    k = 2.222: int_0^r_b dr/f = 0.0649543 GM/c^3 (from 1e-3 r_b: 0.0649543)
+  k = 2.222: the ingoing ray reaches the singularity at finite Killing time: PASS  
+  deliberate failure, the same claim for light reaching the inner horizon from r_b: caught
+  matter per unit entropy today: 0.52149 eV
+  T_reh = 1.8 MeV: N <= 4.9222; c/(a H) when matter and vacuum energy were equal = 6.5275 kpc; bounce to reheating supplies 2.7971 of that = 18.258 kpc
+  matter that came through limits the whole early expansion to 18 kpc: PASS  18.258
+  deliberate failure, only the accelerating part counted (6.5 kpc): caught
+  T_reh = 4.1 MeV: N <= 5.1966; c/(a H) when matter and vacuum energy were equal = 3.7706 kpc; bounce to reheating supplies 2.7988 of that = 10.553 kpc
+  the integral to infinity is B(1/6,1/3)/3 = 2.804: PASS  
+  any accelerating stage with H between H_reh and H_i = Q H_reh: relic mass at most (1 + ln Q)^3 / Q times the constant-H value; largest 3.65405 at Q = 7.3889 (27/e^2 = 3.65405)
+  the general bound is 27/e^2 = 3.65 times the constant-H ceiling: PASS  
+  deliberate failure, the bound with (1 + ln Q)^2: caught
+  k = 10: the expanding edge leaves the white region at u = 30.72689, t = 1.33051 GM/c^3
+  k = 100: the expanding edge leaves the white region at u = 307.91365, t = 1.33331 GM/c^3
+  a heavy hole's white stretch ends at about 4GM/(3c^3) in a dust universe: PASS  1.33331
+  deliberate failure, the white stretch ending at GM/c^3, the radiation-era value: caught
+  at matter-radiation equality the Hubble mass c^3/(2GH) is 2.927e+17 Msun and c^3 t/G is 3.233e+17 Msun
+  a comoving sphere in a radiation bounce would need f = 1 - C/r^2 + C B^4/r^6: PASS  
+  deliberate failure, the same with dust scaling: caught
+  its geometric mass C(1 - B^4/r^4)/(2r) at r = 2, 10, 100 B: 0.2344, 0.04999, 0.005 (in C/B)
+  that mass falls to zero far out, so no hole of fixed positive mass sits there: PASS  
+9. Helium in the Eddington track, the photon share of relic heat, and the early expansion under the NEC
+  Salpeter time 50.054 Myr (hydrogen), 43.923 Myr with Y_p = 0.245 (mu_e = 1.1396); z = 30 to 7.04 lasts 654.22 Myr
+  a 100 Msun seed reaches 4.746e+07 Msun with hydrogen alone and 2.943e+08 Msun with primordial helium
+  the hydrogen track reproduces letter_numbers.log N4 (4.746e7): PASS  4.7458e+07
+  helium raises the track to about 3e8 Msun: PASS  2.943e+08
+  deliberate failure, helium lowering the Eddington rate instead: caught
+  radiation-to-photon energy ratio Omega_r/Omega_gamma = 1.6918 (N_eff = 3.046)
+  Omega_r/Omega_gamma rounds to 1.69: PASS  1.6918
+  deliberate failure, Omega_r/Omega_gamma without the (4/11)^(4/3) neutrino temperature factor: caught
+  1e4 Msun: whole mass as heat at the horizon crossing adds 3.91e-19 of all radiation = 6.61e-19 of the photons; mu at most 1.401 x that = 9.27e-19
+  1e5 Msun: whole mass as heat at the horizon crossing adds 1.24e-17 of all radiation = 2.1e-17 of the photons; mu at most 1.401 x that = 2.94e-17
+  5e7 Msun: whole mass as heat at the horizon crossing adds 1.38e-13 of all radiation = 2.33e-13 of the photons; mu at most 1.401 x that = 3.27e-13
+  photon share for QSO1-mass relics is 2.3e-13 and mu at most 3.3e-13: PASS  
+  seeds of 1e4 to 1e5 Msun stay below 1e-16 of the photons: PASS  
+  weak injection at fixed photon number: mu = 1.4007 x (energy added / photon energy)
+  mu = 1.401 times the fractional energy (Bose-Einstein integrals): PASS  
+  deliberate failure, mu from the same integrals with zeta(3)/zeta(4) dropped: caught
+  NEC: H >= H_reh max(1, (a_d/a)^(3/2)) before reheating, so the bounce-to-reheating path is at most 3 c/(a_d H_reh) = 19.583 kpc at 1.8 MeV
+  any expansion obeying the NEC between the bounce and reheating at 1.8 MeV supplies at most 20 kpc: PASS  19.583
+  deliberate failure, the bound with the decelerating stretch left out (6.5 kpc): caught
+  horizon mass at 1.8 MeV 4.626e+04 Msun; (chi_0/chi_need)^3 = 1.1289
+  the constant-H ceiling at 1.8 MeV is 5.2e4 Msun: PASS  5.222e+04
+  deliberate failure, the ceiling from the Hubble radius today in place of chi_need: caught
+  constant-H ceiling at 1.8 MeV 5.222e+04 Msun; general NEC ceiling 1.908e+05 Msun = 0.0444 of Sgr A*; seeds of 1e4 Msun (1.1853e12 Msun) exceed it 6.21e+06 times
+  seeds of 1e4 Msun exceed the general ceiling at least six million times: PASS  6.21e+06
+  relic-only parent share 1 - X^(-1/3) = 0.9946 for X = 6.21e+06
+  relic seeds alone leave the parent supplying more than 99% of chi_need: PASS  99.46%
+  deliberate failure, relic-only parent share at X = 1e4 instead of 6.2e6: caught
+  1/kappa_- for 10 Msun at M_min = 4.5 Msun: 11.21 microseconds
+10. Steelman upgrades: proper-time warning, Planck breakdown, bound star, near-extremal crossover, DoF shift
+  10 Msun (M_min = 4.5 Msun): |tau_edge,c| -> r_-^2/(3M) = 6.50 microseconds
+  proper-time advance warning at contact is 6.5 microseconds: PASS  6.50
+  deliberate failure, proper-time warning using r_+ instead of r_-: caught
+  rho_c/rho_b at r_- = 0.6853; rho_Pl = 5.155e+96 kg/m^3; kappa_- Delta_Pl = 178.75, Delta_Pl = 2.003 ms
+  CM energy density reaches Planck density at kappa_- Delta = 179 (2.0 ms): PASS  178.75, 2.003
+  deliberate failure, Planck delay computed with kappa_+ instead of kappa_-: caught
+  bound star E1 = 0.7 (R_max = 3.91 GM/c^2): Gamma exp(-kappa_- Delta_III) = 1.5554, 1.5594, 1.5596
+  bound star E1 = 0.7 settles to 1.56: PASS  1.55964
+  deliberate failure, bound star growth as exp(2 kappa_- Delta_III): caught
+  bound star E1 = 0.4 (R_max = 2.35 GM/c^2): Gamma exp(-kappa_- Delta_III) = 1.1992, 1.2014, 1.2016
+  bound star E1 = 0.4 settles to 1.202: PASS  1.20155
+  near-extremal q = 1, k - 1 = 1e-04: eps(Gamma+1)/2 = 1.64730 (sinh^2(1) = 1.38110)
+  near-extremal q = 1, k - 1 = 1e-06: eps(Gamma+1)/2 = 1.41869 (sinh^2(1) = 1.38110)
+  near-extremal q = 1, k - 1 = 1e-08: eps(Gamma+1)/2 = 1.38610 (sinh^2(1) = 1.38110)
+  near-extremal crossover approaches sinh^2(q): PASS  1.38610
+  deliberate failure, near-extremal crossover compared with cosh^2(q): caught
+  re-entry 10000 Msun: t_e = 0.0493 s, T_e = 3.87 MeV
+  re-entry 100000 Msun: t_e = 0.493 s, T_e = 1.22 MeV
+  re-entry 5e+07 Msun: t_e = 246 s, T_e = 0.0732 MeV
+  pre-e+e- DoF shift = 1.1504, em share 10.75/5.5 = 1.9545; 1e4 Msun 8.791e-19, 1e5 Msun 2.788e-17
+  pre-e+e- DoF shift 1.15, em share 1.95, and 1e5 Msun below 1e-16: PASS  
+  deliberate failure, pre-e+e- em share without e+e- pairs (10.75/2): caught
+
+checks failed: 0; deliberate failures caught: 24/24

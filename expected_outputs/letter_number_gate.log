@@ -1,0 +1,95 @@
+FORMULA CHECKS (sympy)
+  extremal: PASS
+  s1_fluid: PASS
+  s1_solution2: PASS
+  s1_growth: PASS
+  nariai: PASS
+  fig_t: PASS
+  rad_edge: PASS
+  rad_ms: PASS
+  nec_inf: PASS
+  nec_early: PASS
+  photon_ratio: PASS
+  collision: PASS
+  bound_star: PASS
+  near_ext: PASS
+  edge: PASS
+  rb: PASS
+  MHS: PASS
+  min: PASS
+  lmyz: PASS
+  rs_hubble: PASS
+  MHt: PASS
+  te: PASS
+  scaling: PASS
+  null: PASS
+  gscale: PASS
+  s1_setup: PASS
+  s1_capture: PASS
+  s1_solution: PASS
+  s1_validity: PASS
+  s1_edge: PASS
+  s1_closed: PASS
+  s1_edge2: PASS
+  s1_closed2: PASS
+  rad_s: PASS
+  hreh: PASS
+  s3_pm: PASS
+  rhocrit: PASS
+
+LETTER
+  letter_bh_older.tex: 102 entries, 116 claims, 0 failures
+
+SUPPLEMENT
+  letter_supplement.tex: 95 entries, 97 claims, 0 failures
+
+PLANTS (each must fail)
+  P1 extra sentence with a new number: caught (2 failures)
+  P2 black-hole mass 2.96 -> 2.99: caught (1 failures)
+  P3 floor 10.8 -> 10.9 in the closing: caught (1 failures)
+  P4 'six million' -> 'ten million': caught (5 failures)
+  P5 g* about 27 -> about 21: caught (1 failures)
+  P6 re-entry bound 3e17 -> 9e17: caught (1 failures)
+  P7 5 Msun bound 215 -> 225 MeV: caught (1 failures)
+  P8 GW bound 224 -> 234 (above the computed 224.5): caught (1 failures)
+  P9 abstract 'a twentieth' -> 'a tenth': caught (2 failures)
+  P10 collision Gamma 10^39 -> 10^38: caught (1 failures)
+  P11 kappa_- Delta 89 -> 80: caught (1 failures)
+  P12 1/kappa_- 11 us -> 15 us: caught (1 failures)
+  P13 GW230529 32 to 104 -> 20 to 104: caught (1 failures)
+  P14 NEC factor 3.65 -> 3.95: caught (1 failures)
+  P15 closing 20 kpc -> 15 kpc: caught (1 failures)
+  P16 helium QSO1 track 2.9e8 -> 2.1e8: caught (1 failures)
+  P17 photon mu 3.3e-13 -> 2.3e-13: caught (1 failures)
+  P18 Harada-Carr 0.31 -> 0.21: caught (1 failures)
+  P19 merged horizon 6.5 km -> 8.7 km: caught (1 failures)
+  P20 neutron star 4.5 % -> 1.4 %: caught (1 failures)
+  P21 lattice g* 31.6 -> 35.0 at 164 MeV: caught (1 failures)
+  P22 mu range 10^5 -> 10^4: caught (1 failures)
+  P23 Planck delay 2.0 ms -> 5.0 ms: caught (1 failures)
+  P24 Planck kappa_- Delta 179 -> 150: caught (1 failures)
+  P25 proper-time warning 6.5 us -> 9.5 us: caught (1 failures)
+  P26 Bondi QSO1 140 to 470 -> 240 to 470: caught (1 failures)
+  S1 floor with radiation 11.50 -> 11.70: caught (1 failures)
+  S2 fluid coefficient 3 sqrt3 -> 2 sqrt3 in the solution: caught (9 failures)
+  S3 extra sentence with a new number: caught (1 failures)
+  S4 Hubble volumes 1.13 -> 1.31: caught (1 failures)
+  S5 dark-matter floor 9.10 -> 9.40: caught (1 failures)
+  S6 App A compression 83 -> 40: caught (1 failures)
+  S7 App A sonic 35.1 -> 25.1: caught (1 failures)
+  S8 App B general ceiling 1.9e5 -> 2.9e5: caught (1 failures)
+  S9 App C NEC 20 kpc -> 15 kpc: caught (1 failures)
+  S10 App C Hubble floor 86.8 -> 43.4: caught (1 failures)
+  S11 App C Omega_c 0.2642 -> 0.2500: caught (1 failures)
+  S12 App C stiff carrier 10.85 -> 10.95 Gyr: caught (1 failures)
+  S13 App D photon ratio 1.69 -> 1.50: caught (1 failures)
+  S14 App D mu coeff 1.401 -> 1.201: caught (1 failures)
+  S15 App E ingoing ray 0.121 -> 0.221: caught (1 failures)
+  S16 App E Gamma exp(-kappa_- Delta) 2.05 -> 3.05: caught (1 failures)
+  S17 App E subcritical bound 13.5 -> 18.5: caught (1 failures)
+  S18 App E bound star 1.56 -> 2.56: caught (1 failures)
+  S19 App E proper density 0.685 -> 0.500: caught (1 failures)
+  S20 App D DoF factor 1.15 -> 1.35: caught (1 failures)
+  S21 App D pre-ee 8.8e-19 -> 5.8e-19: caught (1 failures)
+
+gate failures: letter 0, supplement 0; plants caught: 47/47

@@ -1,0 +1,43 @@
+F1: free-particle g*(T)
+  g*(    1.0 MeV) =  10.681
+  g*(    4.0 MeV) =  10.746
+  g*(    6.8 MeV) =  10.749
+  g*(   30.0 MeV) =  12.579
+  g*(  100.0 MeV) =  16.373
+  g*(  150.0 MeV) =  16.836
+  g*(  250.0 MeV) =  63.315
+  g*(  300.0 MeV) =  64.586
+  g*( 1000.0 MeV) =  76.352
+  u, d, s, gluons and leptons only (no c, b, tau) at 250 MeV: 61.729 (textbook 61.75)
+  g*(4 MeV) = 10.75 to 0.01: PASS  10.7458
+  g*(150 MeV) about 17: PASS  16.836
+  g*(1 GeV) between 62 and 77: PASS  76.352
+  deliberate failure, photons, electrons and neutrinos only at 150 MeV pass 'about 17': caught
+
+F2: threshold against bounce temperature
+  M_min(4 MeV, g* 10.75) = 28841.3 Msun; text: 2.9e4 (4 MeV/T_b)^2 (10.75/g*)^(1/2) Msun
+  coefficient 28841 (letter_numbers_extra K1): PASS  28841.3
+  T_b =    4.0 MeV, g*  10.75: M_min = 2.885e+04 Msun (formula 2.885e+04); with g* 61.75: 1.203e+04
+  formula equals the direct value at 4.0 MeV: PASS  
+  T_b =    6.8 MeV, g*  10.75: M_min = 9980 Msun (formula 9980); with g* 61.75: 4164
+  formula equals the direct value at 6.8 MeV: PASS  
+  T_b =  150.0 MeV, g*  16.84: M_min = 16.39 Msun (formula 16.39); with g* 61.75: 8.557
+  formula equals the direct value at 150.0 MeV: PASS  
+  T_b = 1000.0 MeV, g*  76.35: M_min = 0.1732 Msun (formula 0.1732); with g* 61.75: 0.1925
+  formula equals the direct value at 1000.0 MeV: PASS  
+  1 GeV threshold is about 0.2 Msun for any g* from 61.75 to 76.4: PASS  0.1732 to 0.1925
+  deliberate failure, a 1/T scaling reproduces the 1 GeV value: caught
+
+F3: GW230529 bounce temperature, if its 2.5-4.5 Msun primary is a black hole
+  m = 4.5 Msun: rho_b > 8.6286e+18 kg/m^3; T_b > 206.8 MeV (g* 61.75), 206.3 MeV (free g*(T) solved, g* 62.35), 218.1 MeV (g* 50)
+  self-consistent value rounds with 61.75 value to the same 2 figures at 4.5 Msun: PASS  206.3
+  m = 2.5 Msun: rho_b > 2.7957e+19 kg/m^3; T_b > 277.5 MeV (g* 61.75), 275.1 MeV (free g*(T) solved, g* 63.94), 292.6 MeV (g* 50)
+  self-consistent value rounds with 61.75 value to the same 2 figures at 2.5 Msun: PASS  275.1
+  deliberate failure, g* 10.75 above the crossover gives the text's 210-280: caught
+
+F4: matter-radiation equality
+  z_eq = 3419.4; t_eq = 1.5925e+12 s = 50462 yr; c^3 t_eq/G = 3.2330e+17 Msun
+  every relic below ~3e17 Msun re-enters before equality: PASS  3.233e+17
+  deliberate failure, matter-only age formula at equality gives the same mass: caught
+
+failures: 0

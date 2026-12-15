@@ -1,0 +1,40 @@
+PLANTS
+  P1 M_H(1 s) = 2.0302e5 Msun: PASS  2.03019e+05
+  D1 (factor 2 wrong) caught by P1: YES
+  P2 rho_crit = 2.7754e11 h^2 Msun/Mpc^3: PASS  2.77528e+11
+  P3 S_BH(1 Msun) = 1.05e77 k_B: PASS  1.0490e+77
+  D2 (entropy linear in M) caught at 10 Msun: YES
+  P4 s_0 = 2891 per cm^3: PASS  2891.3
+
+  rho_m = 3.9687e+10 Msun/Mpc^3,  s_0 = 8.4946e+76 k_B/Mpc^3
+
+A. RE-ENTRY TIME t_e = G M / c^3 (radiation era)
+  M = 1e+04 Msun   t_e = 0.04926 s  (0.000821 min, 1.37e-05 h)
+  M = 1e+05 Msun   t_e = 0.4926 s  (0.00821 min, 0.000137 h)
+  M = 5e+07 Msun   t_e = 246.3 s  (4.1 min, 0.0684 h)
+  M = 1e+10 Msun   t_e = 4.926e+04 s  (821 min, 13.7 h)
+
+B. CENSUS: seeds at the little-red-dot number density
+   n [Mpc^-3]  M [Msun]   f_m (of matter)   f_DM (of dark matter)   ceiling/f_DM
+   1e-06      1e+04    2.520e-13         3.003e-13              9.99e+03
+   1e-06      1e+05    2.520e-12         3.003e-12              999
+   1e-06      5e+07    1.260e-09         1.501e-09              2
+   1e-04      1e+04    2.520e-11         3.003e-11              99.9
+   1e-04      1e+05    2.520e-10         3.003e-10              9.99
+   1e-04      5e+07    1.260e-07         1.501e-07              0.02
+   (ceiling 3e-9 is quoted near 1e4 Msun only; its value at 5e7 Msun is not read)
+
+C. ENTROPY of the relics per comoving Mpc^3 over photons + neutrinos today
+   n = 1e-06, M = 1e+04:  S_relics/S_light = 123
+   n = 1e-06, M = 1e+05:  S_relics/S_light = 1.23e+04
+   n = 1e-06, M = 5e+07:  S_relics/S_light = 3.09e+09
+   n = 1e-04, M = 1e+04:  S_relics/S_light = 1.23e+04
+   n = 1e-04, M = 1e+05:  S_relics/S_light = 1.23e+06
+   n = 1e-04, M = 5e+07:  S_relics/S_light = 3.09e+11
+
+D. DISTURBED ENERGY at re-entry, upper estimate f_m * a_e/a_eq
+   n = 1e-04, M = 1e+05: t_e = 0.493 s, a_e/a_eq = 5.53e-07, fraction <= 1.4e-16  (FIRAS mu limit ~ 1e-4)
+   n = 1e-06, M = 5e+07: t_e = 246 s, a_e/a_eq = 1.24e-05, fraction <= 1.6e-14  (FIRAS mu limit ~ 1e-4)
+   n = 1e-04, M = 5e+07: t_e = 246 s, a_e/a_eq = 1.24e-05, fraction <= 1.6e-12  (FIRAS mu limit ~ 1e-4)
+
+plant failures: 0

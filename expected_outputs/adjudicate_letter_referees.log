@@ -1,0 +1,115 @@
+1. Horizons of Eq. (2) and the trapped edge give the same threshold (referee A1, B A3)
+  least value of f is at r = (2 alpha M)^(1/3) and equals 1 - (3/2) M/r: PASS  -3*2**(2/3)*M**(2/3)/(4*alpha**(1/3)) + 1
+  f has a negative stretch (horizons) iff M > (4/(3 sqrt3)) sqrt(alpha): PASS  [4*sqrt(3)*sqrt(alpha)/9]
+  with alpha = 3/(2 pi rho_b) that mass is 16/(3 sqrt3) M_H(rho_b), the least Hubble-sphere mass: PASS  
+  deliberate failure, the same with alpha doubled: caught  
+  So in the model a vacuole has horizons exactly when its edge is trapped at some moment: no vacuole
+  lighter than M_min was ever black, and every one heavier crosses the trapped and anti-trapped stretches.
+
+   Ricci scalar of Eq. (2) extended to r = 0 (referee A7)
+  Schwarzschild: Ricci scalar 0 (control): PASS  
+  Eq. (2): Ricci scalar -6 q / r^6, singular at r = 0 (q = alpha G^2 M^2 / c^4): PASS  -6*q/r**6
+  deliberate failure, the same claimed with -4 q / r^6: caught  
+
+2. After the bounce the edge is anti-trapped exactly while M > M_HS, and M_HS -> M_H away from it (A2)
+  M = 1.2 M_min: white stage ends at rho/rho_b = 1.007e-01, where M_HS / M_H(rho) = 1.172594
+  M = 10 M_min: white stage ends at rho/rho_b = 1.058e-03, where M_HS / M_H(rho) = 1.001589
+    for 10 M_min the white stage ends within 0.2% of M = M_H(t): PASS  
+  M = 1000 M_min: white stage ends at rho/rho_b = 1.055e-07, where M_HS / M_H(rho) = 1.000000
+    for 1000 M_min the white stage ends within 0.2% of M = M_H(t): PASS  
+  M = 1e+06 M_min: white stage ends at rho/rho_b = 1.819e-12, where M_HS / M_H(rho) = 1.000000
+    for 1e+06 M_min the white stage ends within 0.2% of M = M_H(t): PASS  
+  M = 1e+09 M_min: white stage ends at rho/rho_b = 1.819e-12, where M_HS / M_H(rho) = 1.000000
+    for 1e+09 M_min the white stage ends within 0.2% of M = M_H(t): PASS  
+  referee A's x = 1.06e-3 at the end of the white stage for 10 M_min: PASS  1.0580e-03
+  deliberate failure, the white stage claimed to end at rho = rho_b/4 for 10 M_min: caught  
+
+3. In the model stellar collapse bounces at rho_b, so light black holes bound T_b (A1, B A3)
+  black hole of  2.5 Msun: rho_b > 2.796e+19 kg/m^3, T_b > 290.7 MeV (lattice g* 51.28)
+  black hole of  4.5 Msun: rho_b > 8.629e+18 kg/m^3, T_b > 224.5 MeV (lattice g* 44.50)
+  black hole of  5.0 Msun: rho_b > 6.989e+18 kg/m^3, T_b > 214.8 MeV (lattice g* 43.01)
+  black hole of 10.0 Msun: rho_b > 1.747e+18 kg/m^3, T_b > 164.1 MeV (lattice g* 31.60)
+  4.5 and 2.5 Msun reproduce adjudicate_letter_mimo.log: PASS  
+  deliberate failure, free-gas g* 61.75 read as the lattice bound for 4.5 Msun: caught  
+  lattice g*(220.0 MeV) = 43.83
+  lattice g*(224.5 MeV) = 44.51
+  lattice g*(290.7 MeV) = 51.28
+
+4. Inflow through the edge in a radiation contraction and expansion (A3, B A8)
+  energy flux of radiation crossing at the sound speed is 2 rho c_s: PASS  2*sqrt(3)*rho/3
+  deliberate failure, S1's rho c_s read as the same flux: caught  
+  S1 as staged, flux rho c_s: k = 0.8660; before the bounce, from M = M_H to s = 0: factor 6.498; after it, until re-entry: at most 415.8
+  perfect fluid at c_s, flux 2 rho c_s: k = 1.7321; before the bounce, from M = M_H to s = 0: factor 20.392; after it, until re-entry: no limit (k >= 1)
+  flux rho c: k = 1.5000; before the bounce, from M = M_H to s = 0: factor 15.625; after it, until re-entry: no limit (k >= 1)
+  integrator control: k = 0.5 re-enters at the exact ((1 - k s0^(1/3))/(1 - k))^3, about 8: PASS  7.998800 vs exact 7.998800
+  deliberate failure, the control read against 8.1: caught  
+  S1's own flux: after the bounce the hole can grow 416-fold before re-entry: PASS  415.74 vs exact 415.74; from s = 0, 415.85
+  deliberate failure, S1's 'same caps hold after it' (6.5) against the integration: caught  
+  full flux (k = sqrt3): no re-entry up to s = 1e12 M_b, so no cap: PASS  
+  before the bounce the full-flux cap is (1 + sqrt3)^3 = 20.4: PASS  20.392
+  plane rarefaction of radiation (p = rho/3) into near-vacuum, solved by an HLL finite-volume scheme
+  at the initial boundary: v = 0.5750 (sound speed 0.5774), rho = 0.2203 of the surrounding (simple-wave value 0.2186); energy flux = 0.218 of 2 rho c_s
+  plane rarefaction: the flow across the initial boundary is sonic, at a density below the surrounding one: PASS  
+  deliberate failure, the same flow read as moving at the speed of light: caught  
+  closed form M^(1/3) = (1+sqrt3) M_e^(1/3) - sqrt3 s^(1/3) solves d ln M/d(-s) = sqrt3 (M_H/M)^(1/3)/s, M(M_e) = M_e: PASS  residual 0.0e+00
+
+5. If our matter came through, it alone limits inflation after the bounce (A4, B A1, B A2)
+  rho_c = 4786.6 eV/cm^3, s0 = 2891.3/cm^3: matter per unit entropy 0.5215 eV (all), 0.4373 eV (dark)
+  dark matter per unit entropy is referee A's 0.437 eV: PASS  0.4373
+  T_reh = 1.8 MeV: at most 4.92 e-folds against 19.47 needed; they supply 6.53 kpc
+  T_reh = 4.1 MeV: at most 5.20 e-folds against 20.29 needed; they supply 3.77 kpc
+  dark matter alone at 4.1 MeV: referee A's N <= 5.26: PASS  5.255
+  deliberate failure, the same without the cube root (N = ln of the ratio): caught  
+  T_reh = 10 MeV: at most 5.49 e-folds against 21.19 needed; they supply 2.08 kpc
+  T_reh = 100 MeV: at most 6.26 e-folds against 23.57 needed; they supply 0.41 kpc
+  T_reh = 1000 MeV: at most 7.03 e-folds against 26.11 needed; they supply 0.07 kpc
+  T_reh = 1e+06 MeV: at most 9.33 e-folds against 33.08 needed; they supply 0.00 kpc
+  for every T_reh >= 1.8 MeV inflation after the bounce supplies under 10 kpc of the 13.6 Gpc: PASS  largest 6.53 kpc
+  floor with that inflation allowed: 10.8475 Gyr (pure matter, against 10.8476 with none)
+  so the floor is 10.85 Gyr whatever the relics weigh: PASS  10.8475
+
+   The floor needs all our matter: dark matter alone (B A1)
+  Omega_c = 0.2642: floor 9.097 Gyr, history 22.89 Gyr; Omega_m = 0.315: 10.848 Gyr, history 24.64 Gyr
+  dark matter alone gives referee B's 9.10 and 22.9 Gyr: PASS  
+  all matter gives the letter's 10.8 and 24.6 Gyr: PASS  
+
+   What relics alone give, without our matter (for the record)
+  seeds of 1e4 Msun at LRD abundance: Omega 7.93e-13, matter floor 10.0 days; radiation alone with F = 1: 0.649 Gyr
+  radiation alone with F = 1 gives referee B's 0.65 Gyr: PASS  0.649
+
+6. Inflation ceiling when inflation must supply chi_need, as S3 requires (A6, B A5, B A6)
+  chi_0 = 14144.4 Mpc, chi_need = 13584.2 Mpc: (chi_0/chi_need)^3 = 1.1289 Hubble volumes at the start of inflation
+  T_reh = 1.8 MeV: M_lim = 5.2221e+04 Msun (horizon masses), 5.2231e+04 (e-folds); / Sgr A* 4.30e6 = 0.0121; 1e4 seeds / M_lim = 2.270e+07
+    two routes agree at 1.8 MeV: PASS  
+  T_reh = 4.0 MeV: M_lim = 1.0575e+04 Msun (horizon masses), 1.0577e+04 (e-folds); / Sgr A* 4.30e6 = 0.0025; 1e4 seeds / M_lim = 1.121e+08
+    two routes agree at 4.0 MeV: PASS  
+  T_reh = 4.1 MeV: M_lim = 1.0065e+04 Msun (horizon masses), 1.0067e+04 (e-folds); / Sgr A* 4.30e6 = 0.0023; 1e4 seeds / M_lim = 1.178e+08
+    two routes agree at 4.1 MeV: PASS  
+  textbook ceiling x (c/H0 / chi_need)^3 gives the same at 4 MeV: PASS  3.0128e+05 x 0.0351
+  deliberate failure, the distance D to last scattering used in place of chi_need: caught  
+  coefficient at 4 MeV, g* 10.75: 1.0575e+04 Msun; textbook 3.0128e+05, ratio 28.49
+  the 1.8 MeV ceiling is about a hundredth of Sgr A*: PASS  0.0121
+  seeds of 1e4 Msun outweigh the 1.8 MeV ceiling twenty million times: PASS  
+
+7. Width of the parent region (relics alone)
+  chi_0 = D + chi_rec, so chi_0 + chi_need = 2 D: PASS  27728.549 vs 27728.549 Mpc
+  width 2D / chi_0 = 1.9604, volume 7.534
+  relics X = 1.0e+03 times the ceiling: inflation supplies at most 1358.4 Mpc; width at least 1.8644
+  relics X = 2.0e+07 times the ceiling: inflation supplies at most 50.0 Mpc; width at least 1.9569
+  relics X = 2.2e+07 times the ceiling: inflation supplies at most 48.5 Mpc; width at least 1.9570
+  relics alone (X >= 2e7) keep the region at least 1.95 times as wide as chi_0: PASS  1.9569
+  deliberate failure, the same claimed at least 1.96 without the matter premise: caught  
+
+8. Largest primordial black hole at formation (Harada & Carr 2005)
+  Theorem 6 at k = 1/3: 0.3094; its maximum 0.3095 at k = 0.343; Theorem 4 at k -> 1/3: 1.0000
+  Theorem 6 reproduces the paper's 0.309 at k ~ 0.343: PASS  
+  a hydrodynamically produced hole in radiation is under a third of the Hubble radius: PASS  0.3094
+  deliberate failure, the same claimed under a quarter: caught  
+
+9. Re-entry times
+  1e+04 Msun re-enters at t = GM/c^3 = 0.04926 s = 1.37e-05 h
+  5e+07 Msun re-enters at t = GM/c^3 = 246.3 s = 0.0684 h
+  1e+09 Msun re-enters at t = GM/c^3 = 4926 s = 1.37 h
+  1e+10 Msun re-enters at t = GM/c^3 = 4.926e+04 s = 13.7 h
+
+failures: 0

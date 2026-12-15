@@ -1,0 +1,8 @@
+/*.log
+/fig_letter.pdf
+/fig_letter.png
+/fig_penrose.pdf
+/fig_penrose.png
+__pycache__/
+*.pyc
+.mplcache/
